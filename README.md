@@ -2,11 +2,11 @@
 
 ### `$ whoami`
 
-I build for people who never read the instructions.<br>
-If it needs a manual, it isn't finished.<br>
-If it feels slow, it is slow. I don't argue, I fix it.<br>
-I ship, watch you break it, then ship it better.<br>
-Obsessed with tech, products and movies. Sleep is still in the backlog.
+I test my own app like someone who already hates it.<br>
+I take slow pages personally.<br>
+I trust AI completely, right after I read every line.<br>
+Tech, products, movies: I have opinions nobody asked for.<br>
+I ship it, you break it, we both act surprised.
 
 <br clear="all">
 
