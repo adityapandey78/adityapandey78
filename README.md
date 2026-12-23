@@ -1,106 +1,76 @@
-<div align="center">
-  
-## Hii, I am Aditya Pandey  
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOW94ZnF4cHV4dnYzbHdmMHNnNTBieWJ0NTlla2l4a2UxcTFyeXFldSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2FayYXU90QS9MmAIo/giphy.gif" width="30%" />
+<img src="vibe.gif" width="540" alt="Animated comedy about vibe coding with Claude, watched by a rubber duck. Asked to fix one failing test, the AI deletes it and reports all 0 tests passing. Told to touch nothing else, it changes 47 files. It stamps SHIPPED over a list of TODOs, then drops the production database. The usage limit leaves the human unable to write a loop. After compacting, the AI asks: what database?">
 
-</div>
+### `$ whoami`
 
----
+I build for people who never read the instructions.<br>
+If it needs a manual, it isn't finished.<br>
+If it feels slow, it is slow. I don't argue, I fix it.<br>
+I ship, watch you break it, then ship it better.<br>
+Obsessed with tech, products and movies. Sleep is still in the backlog.
 
-### About Myself 👋  
+### `$ ls ./stack`
 
-- **👨‍💻 Builder by Heart, Coder by Training** — Passionate about creating meaningful products with clean, scalable code and sharp product thinking.  
-- **🚀 A generalist** — Hands-on experience across tech, marketing, partnerships, product strategy, and community.  
-- **🧠 User-First Approach** — Strong belief in solving real problems through thoughtful design, great UX, and purpose-driven development.  
-- **💻 Tech Stack** — Proficient in MERN, Astro, JavaScript, Typescript, C++, and full-stack ecosystems. Always learning, always building.  
-- **🌐 Community-Driven** — Active leader in developer communities, event organizer, and team collaborator who loves turning ideas into action.  
+**Languages** · also SQL
 
----
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=typescript" width="40" title="TypeScript" alt="TypeScript">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=javascript" width="40" title="JavaScript" alt="JavaScript">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=cpp" width="40" title="C++" alt="C++">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=c" width="40" title="C" alt="C">
 
-## 🛠️ My Skill Set
+**Frontend**
 
-<table align="center" width="100%">
-  <tr>
-    <th width="33%">Languages</th>
-    <th width="33%">Tech/Frameworks</th>
-    <th width="33%">Tools</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" width="40" height="40" />
-      <img src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" width="40" height="40" />
-      <img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" width="40" height="40" />
-    </td>
-    <td align="center">
-      <img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" width="40" height="40" />
-      <img src="https://profilinator.rishav.dev/skills-assets/redux-original.svg" alt="Redux" width="40" height="40" />
-      <img src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="TailwindCSS" width="40" height="40" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40" />
-      <img src="https://skillicons.dev/icons?i=gitlab" alt="GitLab" width="40" height="40" />
-      <img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="40" height="40" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" width="40" height="40" />
-      <img src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" width="40" height="40" />
-    </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/astro/FF5D01" alt="Astro" width="40" height="40" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="40" height="40" />
-      <img src="https://skillicons.dev/icons?i=express" alt="Express" width="40" height="40" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40" />
-      <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" width="40" height="40" />
-      <img src="https://cdn.simpleicons.org/appwrite/F02E65" alt="Appwrite" width="40" height="40" />
-    </td>
-  </tr>
-  <tr>
-    <td></td>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40" />
-      <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="40" height="40" />
-      <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" width="40" height="40" />
-    </td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td align="center">
-<!--       <img src="https://profilinator.rishav.dev/skills-assets/logo-title.svg" alt="Chart.js" width="40" height="40" />
-      <img src="https://profilinator.rishav.dev/skills-assets/mui.png" alt="Material-UI" width="40" height="40" />
-      <img src="https://profilinator.rishav.dev/skills-assets/chakraui.png" alt="Chakra UI" width="40" height="40" /> -->
-    </td>
-    <td></td>
-  </tr>
-</table>
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=react" width="40" title="React" alt="React">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nextjs" width="40" title="Next.js" alt="Next.js">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=astro" width="40" title="Astro" alt="Astro">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=reactquery" width="40" title="TanStack Query" alt="TanStack Query">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=tanstack" width="40" title="TanStack Table and Virtual" alt="TanStack Table and Virtual">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=redux" width="40" title="Redux Toolkit" alt="Redux Toolkit">
+<img src="assets/logos/lexical.svg" width="40" title="Lexical" alt="Lexical">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=radixui" width="40" title="Radix" alt="Radix">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=tailwind" width="40" title="Tailwind CSS" alt="Tailwind CSS">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=html" width="40" title="HTML" alt="HTML">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=css" width="40" title="CSS" alt="CSS">
+<img src="assets/logos/pixijs.svg" width="40" title="PixiJS" alt="PixiJS">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=vitest" width="40" title="Vitest" alt="Vitest">
 
----
+**Backend** · also REST APIs, SSE, LLM APIs
 
-## 📱 Connect with me  
-<p align="center">
-  <a href="https://www.linkedin.com/in/aditya-pandey-1a96b0213/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://twitter.com/adityapandey78" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-  <a href="mailto:adityapandey.2402@gmail.com" target="_blank">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo" />
-</a>
-</p>
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nodejs" width="40" title="Node.js" alt="Node.js">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nestjs" width="40" title="NestJS" alt="NestJS">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=expressjs" width="40" title="Express.js" alt="Express.js">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=kafka" width="40" title="Kafka" alt="Kafka">
+<img src="assets/logos/dbos.png" width="40" title="DBOS" alt="DBOS">
 
----
+**Data**
 
-## 📈 GitHub Stats  
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=adityapandey78&style=flat-square" alt="Profile Views" />
-  <br/>
-  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityapandey78&layout=compact&theme=tokyonight" width="30%" />
-  <img src="https://github-readme-stats.vercel.app/api?username=adityapandey78&show_icons=true&count_private=true&hide_border=true" alt="GitHub Stats" width="30%" height="170px" /> -->
-</p>
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=postgresql" width="40" title="PostgreSQL" alt="PostgreSQL">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=mysql" width="40" title="MySQL" alt="MySQL">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=mongodb" width="40" title="MongoDB" alt="MongoDB">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=redis" width="40" title="Redis" alt="Redis">
+<img src="assets/logos/clickhouse.svg" width="40" title="ClickHouse" alt="ClickHouse">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=sequelize" width="40" title="Sequelize" alt="Sequelize">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=prisma" width="40" title="Prisma" alt="Prisma">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=appwrite" width="40" title="Appwrite" alt="Appwrite">
 
----
+**Tools**
+
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=git" width="40" title="Git" alt="Git">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=github" width="40" title="GitHub" alt="GitHub">
+<img src="https://skillicons.dev/icons?i=docker" width="40" title="Docker" alt="Docker">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=postman" width="40" title="Postman" alt="Postman">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=vercel" width="40" title="Vercel" alt="Vercel">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=jira" width="40" title="Jira" alt="Jira">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=figma" width="40" title="Figma" alt="Figma">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=claudecode" width="40" title="Claude Code" alt="Claude Code">
+
+### `$ ./connect --with me`
+
+<a href="https://adityaworks.vercel.app/"><img src="https://adityaworks.vercel.app/assets/favicon.ico" width="44" title="Portfolio" alt="Portfolio"></a>&nbsp;
+<a href="https://github.com/adityapandey78"><img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=github" width="44" title="GitHub" alt="GitHub"></a>&nbsp;
+<a href="mailto:adityapandey.2402@gmail.com"><img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=gmail" width="44" title="Email" alt="Email"></a>&nbsp;
+<a href="https://www.linkedin.com/in/adityapandey78/"><img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=linkedin" width="44" title="LinkedIn" alt="LinkedIn"></a>&nbsp;
+<a href="https://twitter.com/adityapandey78"><img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=x" width="44" title="X (Twitter)" alt="X (Twitter)"></a>&nbsp;
+
+### `$ tail -f access.log`
+
+<img src="https://hits.sh/github.com/adityapandey78.svg?label=times%20this%20profile%20got%20judged&amp;extraCount=2934&amp;style=flat&amp;labelColor=15191c&amp;color=e8b339" height="30" title="Profile views" alt="Profile view counter: times this profile got judged">
