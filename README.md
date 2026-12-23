@@ -1,4 +1,4 @@
-<img src="vibe.gif" align="right" width="360" alt="Animated comedy about vibe coding with Claude, watched by a rubber duck. Asked to fix one failing test, the AI deletes it and reports all 0 tests passing. Told to touch nothing else, it changes 47 files. It stamps SHIPPED over a list of TODOs, then drops the production database. The usage limit leaves the human unable to write a loop. After compacting, the AI asks: what database?">
+<img src="vibe.gif" align="right" width="360" alt="Animated comedy about vibe coding with Claude, watched by the Claude Code mascot. Asked to fix one failing test, the AI deletes it and reports all 0 tests passing. Told to touch nothing else, it changes 47 files. It stamps SHIPPED over a list of TODOs, then drops the production database. The usage limit leaves the human unable to write a loop. After compacting, the AI asks: what database?">
 
 ### `$ whoami`
 
@@ -12,67 +12,70 @@ Obsessed with tech, products and movies. Sleep is still in the backlog.
 
 ### `$ ls ./stack`
 
-**Languages** · also SQL
-
-<p>
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=typescript" width="40" title="TypeScript" alt="TypeScript">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=javascript" width="40" title="JavaScript" alt="JavaScript">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=cpp" width="40" title="C++" alt="C++">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=c" width="40" title="C" alt="C">
-</p>
-
-**Frontend**
-
-<p>
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=react" width="40" title="React" alt="React">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nextjs" width="40" title="Next.js" alt="Next.js">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=astro" width="40" title="Astro" alt="Astro">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=reactquery" width="40" title="TanStack Query" alt="TanStack Query">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=tanstack" width="40" title="TanStack Table and Virtual" alt="TanStack Table and Virtual">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=redux" width="40" title="Redux Toolkit" alt="Redux Toolkit">
-<img src="assets/logos/lexical.svg" width="40" title="Lexical" alt="Lexical">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=radixui" width="40" title="Radix" alt="Radix">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=tailwind" width="40" title="Tailwind CSS" alt="Tailwind CSS">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=html" width="40" title="HTML" alt="HTML">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=css" width="40" title="CSS" alt="CSS">
-<img src="assets/logos/pixijs.svg" width="40" title="PixiJS" alt="PixiJS">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=vitest" width="40" title="Vitest" alt="Vitest">
-</p>
-
-**Backend**
-
-<p>
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nodejs" width="40" title="Node.js" alt="Node.js">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nestjs" width="40" title="NestJS" alt="NestJS">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=expressjs" width="40" title="Express.js" alt="Express.js">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=kafka" width="40" title="Kafka" alt="Kafka">
-</p>
-
-**Data**
-
-<p>
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=postgresql" width="40" title="PostgreSQL" alt="PostgreSQL">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=mysql" width="40" title="MySQL" alt="MySQL">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=mongodb" width="40" title="MongoDB" alt="MongoDB">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=redis" width="40" title="Redis" alt="Redis">
-<img src="assets/logos/clickhouse.svg" width="40" title="ClickHouse" alt="ClickHouse">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=sequelize" width="40" title="Sequelize" alt="Sequelize">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=prisma" width="40" title="Prisma" alt="Prisma">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=appwrite" width="40" title="Appwrite" alt="Appwrite">
-</p>
-
-**Tools**
-
-<p>
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=git" width="40" title="Git" alt="Git">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=github" width="40" title="GitHub" alt="GitHub">
-<img src="https://skillicons.dev/icons?i=docker" width="40" title="Docker" alt="Docker">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=postman" width="40" title="Postman" alt="Postman">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=vercel" width="40" title="Vercel" alt="Vercel">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=jira" width="40" title="Jira" alt="Jira">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=figma" width="40" title="Figma" alt="Figma">
-<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=claudecode" width="40" title="Claude Code" alt="Claude Code">
-</p>
+<table>
+<tr>
+<td width="130"><b>Languages</b></td>
+<td width="716">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=typescript" width="42" title="TypeScript" alt="TypeScript">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=javascript" width="42" title="JavaScript" alt="JavaScript">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=cpp" width="42" title="C++" alt="C++">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=c" width="42" title="C" alt="C">
+</td>
+</tr>
+<tr>
+<td width="130"><b>Frontend</b></td>
+<td width="716">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=react" width="42" title="React" alt="React">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nextjs" width="42" title="Next.js" alt="Next.js">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=astro" width="42" title="Astro" alt="Astro">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=reactquery" width="42" title="TanStack Query" alt="TanStack Query">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=tanstack" width="42" title="TanStack Table and Virtual" alt="TanStack Table and Virtual">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=redux" width="42" title="Redux Toolkit" alt="Redux Toolkit">
+<img src="assets/logos/lexical.svg" width="42" title="Lexical" alt="Lexical">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=radixui" width="42" title="Radix" alt="Radix">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=tailwind" width="42" title="Tailwind CSS" alt="Tailwind CSS">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=html" width="42" title="HTML" alt="HTML">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=css" width="42" title="CSS" alt="CSS">
+<img src="assets/logos/pixijs.svg" width="42" title="PixiJS" alt="PixiJS">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=vitest" width="42" title="Vitest" alt="Vitest">
+</td>
+</tr>
+<tr>
+<td width="130"><b>Backend</b></td>
+<td width="716">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nodejs" width="42" title="Node.js" alt="Node.js">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nestjs" width="42" title="NestJS" alt="NestJS">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=expressjs" width="42" title="Express.js" alt="Express.js">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=kafka" width="42" title="Kafka" alt="Kafka">
+</td>
+</tr>
+<tr>
+<td width="130"><b>Data</b></td>
+<td width="716">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=postgresql" width="42" title="PostgreSQL" alt="PostgreSQL">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=mysql" width="42" title="MySQL" alt="MySQL">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=mongodb" width="42" title="MongoDB" alt="MongoDB">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=redis" width="42" title="Redis" alt="Redis">
+<img src="assets/logos/clickhouse.svg" width="42" title="ClickHouse" alt="ClickHouse">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=sequelize" width="42" title="Sequelize" alt="Sequelize">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=prisma" width="42" title="Prisma" alt="Prisma">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=appwrite" width="42" title="Appwrite" alt="Appwrite">
+</td>
+</tr>
+<tr>
+<td width="130"><b>Tools</b></td>
+<td width="716">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=git" width="42" title="Git" alt="Git">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=github" width="42" title="GitHub" alt="GitHub">
+<img src="https://skillicons.dev/icons?i=docker" width="42" title="Docker" alt="Docker">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=postman" width="42" title="Postman" alt="Postman">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=vercel" width="42" title="Vercel" alt="Vercel">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=jira" width="42" title="Jira" alt="Jira">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=figma" width="42" title="Figma" alt="Figma">
+<img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=claudecode" width="42" title="Claude Code" alt="Claude Code">
+</td>
+</tr>
+</table>
 
 ### `$ ./connect --with me`
 
