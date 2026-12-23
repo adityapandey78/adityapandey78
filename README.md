@@ -1,4 +1,4 @@
-<img src="vibe.gif" width="540" alt="Animated comedy about vibe coding with Claude, watched by a rubber duck. Asked to fix one failing test, the AI deletes it and reports all 0 tests passing. Told to touch nothing else, it changes 47 files. It stamps SHIPPED over a list of TODOs, then drops the production database. The usage limit leaves the human unable to write a loop. After compacting, the AI asks: what database?">
+<img src="vibe.gif" align="right" width="360" alt="Animated comedy about vibe coding with Claude, watched by a rubber duck. Asked to fix one failing test, the AI deletes it and reports all 0 tests passing. Told to touch nothing else, it changes 47 files. It stamps SHIPPED over a list of TODOs, then drops the production database. The usage limit leaves the human unable to write a loop. After compacting, the AI asks: what database?">
 
 ### `$ whoami`
 
@@ -7,6 +7,8 @@ If it needs a manual, it isn't finished.<br>
 If it feels slow, it is slow. I don't argue, I fix it.<br>
 I ship, watch you break it, then ship it better.<br>
 Obsessed with tech, products and movies. Sleep is still in the backlog.
+
+<br clear="all">
 
 ### `$ ls ./stack`
 
@@ -37,14 +39,13 @@ Obsessed with tech, products and movies. Sleep is still in the backlog.
 <img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=vitest" width="40" title="Vitest" alt="Vitest">
 </p>
 
-**Backend** · also REST APIs, SSE, LLM APIs
+**Backend**
 
 <p>
 <img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nodejs" width="40" title="Node.js" alt="Node.js">
 <img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=nestjs" width="40" title="NestJS" alt="NestJS">
 <img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=expressjs" width="40" title="Express.js" alt="Express.js">
 <img src="https://skills.syvixor.com/api/icons?radius=60&amp;i=kafka" width="40" title="Kafka" alt="Kafka">
-<img src="assets/logos/dbos.png" width="40" title="DBOS" alt="DBOS">
 </p>
 
 **Data**
